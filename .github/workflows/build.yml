@@ -1,0 +1,30 @@
+name: Build TPAPlugin
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Kodu indir
+        uses: actions/checkout@v3
+
+      - name: Java 17 kur
+        uses: actions/setup-java@v3
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+
+      - name: Maven ile derle
+        run: mvn clean package -f TPAPlugin/pom.xml
+
+      - name: JAR dosyasını yükle
+        uses: actions/upload-artifact@v3
+        with:
+          name: TPAPlugin
+          path: TPAPlugin/target/TPAPlugin-1.0.0.jar
