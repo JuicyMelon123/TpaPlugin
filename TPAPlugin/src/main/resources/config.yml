@@ -1,0 +1,15 @@
+################################################################################
+#                        TPA Plugin - Ayarlar / Config                         #
+################################################################################
+
+# TPA isteği bekleme süresi (saniye cinsinden)
+# Bu değeri değiştirerek cooldown süresini ayarlayabilirsin.
+tpa-cooldown-seconds: 15
+
+# TPA kabul edildikten sonra ışınlanma öncesi bekleme süresi (saniye)
+# Oyuncu bu süre içinde hareket ederse ışınlanma iptal edilir.
+teleport-warmup-seconds: 5
+
+# TPA isteğinin zaman aşımı süresi (saniye)
+# Bu süre içinde isteğe cevap verilmezse otomatik iptal olur.
+request-timeout-seconds: 60

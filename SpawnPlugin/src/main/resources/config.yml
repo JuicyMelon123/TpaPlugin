@@ -1,0 +1,16 @@
+################################################################################
+#                      Spawn Plugin - Ayarlar / Config                         #
+################################################################################
+
+# /spawn komutundan sonra ışınlanmadan önce bekleme süresi (saniye)
+# Oyuncu bu süre içinde hareket ederse ışınlanma iptal edilir.
+warmup-seconds: 5
+
+# Spawn konumu (otomatik doldurulur, elle düzenleme önerilmez)
+spawn:
+  world: null
+  x: 0.0
+  y: 64.0
+  z: 0.0
+  yaw: 0.0
+  pitch: 0.0
